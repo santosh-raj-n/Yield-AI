@@ -1,0 +1,14 @@
+{
+    "Andhra Pradesh": ["Visakhapatnam", "Vijayawada", "Guntur"],
+    "Delhi": ["New Delhi", "Dwarka", "Rohini"],
+    "Gujarat": ["Ahmedabad", "Surat", "Vadodara"],
+    "Karnataka": ["Bangalore", "Mysore", "Hubli"],
+    "Kerala": ["Kochi", "Thiruvananthapuram", "Kozhikode"],
+    "Maharashtra": ["Mumbai", "Pune", "Nagpur"],
+    "Punjab": ["Ludhiana", "Amritsar", "Jalandhar"],
+    "Rajasthan": ["Jaipur", "Jodhpur", "Udaipur"],
+    "Tamil Nadu": ["Chennai", "Coimbatore", "Madurai"],
+    "Telangana": ["Hyderabad", "Warangal", "Nizamabad"],
+    "Uttar Pradesh": ["Lucknow", "Kanpur", "Varanasi"],
+    "West Bengal": ["Kolkata", "Siliguri", "Durgapur"]
+}

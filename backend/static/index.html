@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yield AI - Smart Crop Prediction System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-backdrop"></div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        Yield AI - Hybrid Ensemble Prediction System
+                    </div>
+                    <h1>Smart crop predictions with a modern agricultural intelligence dashboard.</h1>
+                    <p class="hero-tagline">Analyze soil health, weather context, and ensemble model consensus in one professional prediction workflow built for confident field decisions.</p>
+
+                    <div class="hero-actions">
+                        <a href="#prediction-workspace" class="btn btn-primary hero-btn">Start Prediction</a>
+                        <div class="hero-chip">
+                            <span class="chip-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M4 18h16M7 15l3-3 3 2 4-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                    <circle cx="7" cy="15" r="1.5" fill="currentColor"></circle>
+                                    <circle cx="10" cy="12" r="1.5" fill="currentColor"></circle>
+                                    <circle cx="13" cy="14" r="1.5" fill="currentColor"></circle>
+                                    <circle cx="17" cy="9" r="1.5" fill="currentColor"></circle>
+                                </svg>
+                            </span>
+                            <span>Random Forest + XGBoost + CNN</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-stats">
+                        <article class="metric-card">
+                            <span class="metric-label">Prediction Engine</span>
+                            <strong>Hybrid Ensemble</strong>
+                            <p>Balanced voting across classical ML and deep learning models.</p>
+                        </article>
+                        <article class="metric-card">
+                            <span class="metric-label">Workflow</span>
+                            <strong>Soil to Harvest</strong>
+                            <p>Inputs, recommendation, yield estimate, and harvest timeline.</p>
+                        </article>
+                        <article class="metric-card">
+                            <span class="metric-label">Experience</span>
+                            <strong>Review-Ready UI</strong>
+                            <p>Clean cards, fast scans, responsive layout, and polished micro-interactions.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="container main-dashboard" id="prediction-workspace">
+            <section class="dashboard-intro section-card">
+                <div class="section-heading">
+                    <span class="section-kicker">Prediction Workspace</span>
+                    <h2>Enter field inputs and generate a complete crop recommendation report.</h2>
+                    <p>This workspace keeps inputs, weather mode selection, and model outputs visually organized for a smooth user experience.</p>
+                </div>
+                <div class="quick-points">
+                    <div class="quick-point">
+                        <span class="quick-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 21c4.418 0 8-3.806 8-8.5 0-5.5-8-10-8-10s-8 4.5-8 10c0 4.694 3.582 8.5 8 8.5Z" fill="none" stroke="currentColor" stroke-width="1.8"></path>
+                                <path d="M9 12.5 11 14.5 15.5 10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <strong>Soil Insight</strong>
+                            <p>NPK and pH inputs with upload-assisted entry.</p>
+                        </div>
+                    </div>
+                    <div class="quick-point">
+                        <span class="quick-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M4 10.5a4.5 4.5 0 0 1 8.706-1.53A4 4 0 1 1 16 17H7a3 3 0 1 1 .293-5.985" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <strong>Weather Context</strong>
+                            <p>Auto-detection or manual Indian city selection.</p>
+                        </div>
+                    </div>
+                    <div class="quick-point">
+                        <span class="quick-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 19V9m7 10V5m7 14v-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+                                <path d="M3 19h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <strong>Actionable Output</strong>
+                            <p>Recommendation, confidence, yield, and harvest timeline.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="workspace-main">
+                    <div class="section-header">
+                        <span class="section-kicker">Input Panel</span>
+                        <h2>Crop Prediction System</h2>
+                        <p>Enter soil parameters and choose how you want to set the weather location.</p>
+                    </div>
+
+                    <form id="prediction-form" class="form-card">
+                        <div class="form-grid">
+                            <div class="form-group panel-card">
+                                <div class="group-heading">
+                                    <span class="group-icon">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="M12 21c4.418 0 8-3.806 8-8.5 0-5.5-8-10-8-10s-8 4.5-8 10c0 4.694 3.582 8.5 8 8.5Z" fill="none" stroke="currentColor" stroke-width="1.8"></path>
+                                            <path d="M9 12.5 11 14.5 15.5 10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                                        </svg>
+                                    </span>
+                                    <div>
+                                        <h3>Soil Nutrients</h3>
+                                        <p>Essential chemical indicators in kg/ha for accurate crop matching.</p>
+                                    </div>
+                                </div>
+
+                                <div class="upload-card">
+                                    <label for="soil-report" class="upload-label">Upload Soil Report (PDF)</label>
+                                    <input type="file" id="soil-report" name="soil_report" accept=".pdf,application/pdf">
+                                    <span class="helper">Upload a soil test PDF to auto-fill Nitrogen, Phosphorus, Potassium, and pH.</span>
+                                    <div id="upload-feedback" class="upload-feedback" style="display: none;"></div>
+                                    <button type="button" id="clear-uploaded-data" class="btn btn-secondary clear-upload-btn" style="display: none;">
+                                        Clear Uploaded Data
+                                    </button>
+                                </div>
+
+                                <div class="input-group" data-field="N">
+                                    <label for="nitrogen">Nitrogen (N)</label>
+                                    <input type="number" id="nitrogen" name="N" min="0" max="140" step="0.1" required placeholder="e.g., 90">
+                                    <span class="helper">Range: 0-140</span>
+                                </div>
+
+                                <div class="input-group" data-field="P">
+                                    <label for="phosphorus">Phosphorus (P)</label>
+                                    <input type="number" id="phosphorus" name="P" min="0" max="145" step="0.1" required placeholder="e.g., 42">
+                                    <span class="helper">Range: 0-145</span>
+                                </div>
+
+                                <div class="input-group" data-field="K">
+                                    <label for="potassium">Potassium (K)</label>
+                                    <input type="number" id="potassium" name="K" min="0" max="205" step="0.1" required placeholder="e.g., 43">
+                                    <span class="helper">Range: 0-205</span>
+                                </div>
+
+                                <div class="input-group" data-field="ph">
+                                    <label for="ph">pH Level</label>
+                                    <input type="number" id="ph" name="ph" min="0" max="14" step="0.01" required placeholder="e.g., 6.5">
+                                    <span class="helper">Range: 0-14</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group panel-card">
+                                <div class="group-heading">
+                                    <span class="group-icon">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="M4 10.5a4.5 4.5 0 0 1 8.706-1.53A4 4 0 1 1 16 17H7a3 3 0 1 1 .293-5.985" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                                        </svg>
+                                    </span>
+                                    <div>
+                                        <h3>Location and Timing</h3>
+                                        <p>Optional cultivation context for yield and harvest forecasting.</p>
+                                    </div>
+                                </div>
+
+                                <div class="input-group">
+                                    <label for="area">Cultivation Area (hectares)</label>
+                                    <input type="number" id="area" name="area" min="0.1" step="0.1" value="1" placeholder="e.g., 10">
+                                    <span class="helper">Used for total yield calculation.</span>
+                                </div>
+
+                                <div class="input-group">
+                                    <label for="planting-date">Planting Date</label>
+                                    <input type="date" id="planting-date" name="planting_date">
+                                    <span class="helper">Used for harvest date prediction.</span>
+                                </div>
+
+                                <div class="info-box">
+                                    <strong>Weather Source Selection</strong>
+                                    <p>Choose automatic weather lookup or manually search for an Indian city.</p>
+
+                                    <div class="location-mode-selector">
+                                        <label class="location-mode-option active" for="location-mode-auto">
+                                            <input type="radio" id="location-mode-auto" name="location_mode" value="auto" checked>
+                                            <span>Auto Detect</span>
+                                        </label>
+                                        <label class="location-mode-option" for="location-mode-manual">
+                                            <input type="radio" id="location-mode-manual" name="location_mode" value="manual">
+                                            <span>Manual Select</span>
+                                        </label>
+                                    </div>
+
+                                    <div id="manual-location-panel" class="manual-location-panel">
+                                        <div class="input-group compact">
+                                            <label for="city-search">Search City (India)</label>
+                                            <input type="text" id="city-search" name="city_search" placeholder="Type a city name">
+                                            <div id="city-suggestions" class="city-suggestions"></div>
+                                        </div>
+
+                                        <div id="selected-city-display" class="selected-city-display" style="display: none;"></div>
+                                        <span class="helper">Manual selection overrides auto-detection and searches across Indian cities.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span class="btn-text">Get Complete Prediction</span>
+                            <span class="btn-loader" style="display: none;">
+                                <span class="spinner"></span> Predicting...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="support-strip section-card">
+                <div class="support-strip-header">
+                    <span class="section-kicker">System Highlights</span>
+                    <h3>Compact overview of the dashboard workflow</h3>
+                </div>
+                <div class="support-grid">
+                    <div class="support-item">
+                        <strong>Prediction Engine</strong>
+                        <span>Hybrid ensemble with Random Forest, XGBoost, and CNN voting.</span>
+                    </div>
+                    <div class="support-item">
+                        <strong>Input Workflow</strong>
+                        <span>Upload soil reports, enter field data, and choose weather mode.</span>
+                    </div>
+                    <div class="support-item">
+                        <strong>Output Report</strong>
+                        <span>Crop recommendation, yield estimate, harvest window, and PDF export.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="results" class="results-section" style="display: none;">
+                <div class="results-header section-card">
+                    <div class="section-heading">
+                        <span class="section-kicker">Prediction Report</span>
+                        <h2>AI-generated recommendation dashboard</h2>
+                        <p>Review the recommended crop, supporting soil and weather context, production estimate, and harvest timeline in a structured presentation-friendly layout.</p>
+                    </div>
+                </div>
+
+                <div id="report-content" class="report-content">
+                    <div class="result-card">
+                        <div class="result-title">
+                            <span class="result-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 21c4.418 0 8-3.806 8-8.5 0-5.5-8-10-8-10s-8 4.5-8 10c0 4.694 3.582 8.5 8 8.5Z" fill="none" stroke="currentColor" stroke-width="1.8"></path>
+                                    <path d="M9 12.5 11 14.5 15.5 10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                                </svg>
+                            </span>
+                            <h3>Soil Summary</h3>
+                        </div>
+                        <div class="soil-summary-grid">
+                            <div class="stat-box compact">
+                                <span class="stat-label">Nitrogen (N)</span>
+                                <span id="report-nitrogen" class="stat-value">-</span>
+                                <span class="stat-unit">kg/ha</span>
+                            </div>
+                            <div class="stat-box compact">
+                                <span class="stat-label">Phosphorus (P)</span>
+                                <span id="report-phosphorus" class="stat-value">-</span>
+                                <span class="stat-unit">kg/ha</span>
+                            </div>
+                            <div class="stat-box compact">
+                                <span class="stat-label">Potassium (K)</span>
+                                <span id="report-potassium" class="stat-value">-</span>
+                                <span class="stat-unit">kg/ha</span>
+                            </div>
+                            <div class="stat-box compact">
+                                <span class="stat-label">pH</span>
+                                <span id="report-ph" class="stat-value">-</span>
+                                <span class="stat-unit">level</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-title">
+                            <span class="result-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M4 10.5a4.5 4.5 0 0 1 8.706-1.53A4 4 0 1 1 16 17H7a3 3 0 1 1 .293-5.985" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                                </svg>
+                            </span>
+                            <h3>Location and Weather</h3>
+                        </div>
+                        <div class="location-info">
+                            <p><strong>Location:</strong> <span id="location-text">-</span></p>
+                            <p><strong>Current:</strong> <span id="current-weather">-</span></p>
+                            <p><strong>Forecast (5-day avg):</strong> <span id="forecast-weather">-</span></p>
+                        </div>
+                    </div>
+
+                    <div class="result-card highlight">
+                        <div class="result-title">
+                            <span class="result-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M5 19V9m7 10V5m7 14v-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+                                    <path d="M3 19h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+                                </svg>
+                            </span>
+                            <h3>Crop Recommendation</h3>
+                        </div>
+
+                        <div class="main-prediction">
+                            <div class="predicted-crop">
+                                <span class="label">Recommended Crop</span>
+                                <span id="predicted-crop" class="value">-</span>
+                            </div>
+                            <div class="confidence-badge">
+                                <span id="confidence">-</span>%
+                            </div>
+                        </div>
+
+                        <div class="crop-details">
+                            <div class="detail-item">
+                                <span class="icon">Season</span>
+                                <div>
+                                    <strong>Best Window</strong>
+                                    <span id="season">-</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <span class="icon">Cycle</span>
+                                <div>
+                                    <strong>Duration</strong>
+                                    <span id="duration">-</span> days
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="top-crops">
+                            <h4>Top 5 Suitable Crops</h4>
+                            <div id="top-crops-list" class="top-crops-list"></div>
+                        </div>
+
+                        <div class="model-consensus">
+                            <h4>Model Consensus</h4>
+                            <p><strong>Ensemble Prediction:</strong> Using weighted voting from RF (35%) + XGBoost (35%) + CNN (30%).</p>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-title">
+                            <span class="result-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M5 19V9m7 10V5m7 14v-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+                                    <path d="M3 19h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+                                </svg>
+                            </span>
+                            <h3>Yield Prediction</h3>
+                        </div>
+
+                        <div class="yield-stats">
+                            <div class="stat-box">
+                                <span class="stat-label">Per Hectare</span>
+                                <span id="yield-per-ha" class="stat-value">-</span>
+                                <span class="stat-unit">quintals/ha</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-label">Total Production</span>
+                                <span id="total-yield" class="stat-value">-</span>
+                                <span class="stat-unit">quintals</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-label">Area</span>
+                                <span id="area-display" class="stat-value">-</span>
+                                <span class="stat-unit">hectares</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-title">
+                            <span class="result-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 4v3m10-3v3M4 10h16M6 20h12a2 2 0 0 0 2-2V8H4v10a2 2 0 0 0 2 2Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                                </svg>
+                            </span>
+                            <h3>Harvest Prediction</h3>
+                        </div>
+
+                        <div class="harvest-timeline">
+                            <div class="timeline-item">
+                                <span class="timeline-label">Planting Date</span>
+                                <span id="planting-date-display" class="timeline-value">-</span>
+                            </div>
+                            <div class="timeline-arrow">-></div>
+                            <div class="timeline-item">
+                                <span class="timeline-label">Harvest Date</span>
+                                <span id="harvest-date" class="timeline-value">-</span>
+                            </div>
+                        </div>
+
+                        <div class="days-remaining">
+                            <span class="label">Days Remaining</span>
+                            <span id="days-remaining" class="value">-</span> days
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" id="download-report-btn" class="btn btn-primary report-download-btn">
+                    Download Report (PDF)
+                </button>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-content">
+                <div>
+                    <p>&copy; 2026 Yield AI - Hybrid Ensemble Prediction System</p>
+                    <p>Powered by Random Forest + XGBoost + CNN</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div id="pdf-report-template" class="pdf-report-root" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
